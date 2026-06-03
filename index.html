@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Amit Cake Shop</title>
+    <style>
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+            background:#fff5f7;
+        }
+
+        header{
+            background:#ff69b4;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        .products{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:20px;
+            padding:30px;
+        }
+
+        .card{
+            background:white;
+            width:250px;
+            border-radius:15px;
+            box-shadow:0 0 10px rgba(0,0,0,0.2);
+            text-align:center;
+            padding:15px;
+        }
+
+        .card img{
+            width:100%;
+            border-radius:10px;
+        }
+
+        button{
+            background:#ff69b4;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            border-radius:20px;
+            cursor:pointer;
+        }
+
+        footer{
+            background:#ff69b4;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🎂 Amit Cake Shop 🎂</h1>
+    <p>Fresh & Delicious Cakes</p>
+</header>
+
+<div class="products">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500" alt="">
+        <h2>Chocolate Cake</h2>
+        <p>₹499</p>
+        <button onclick="alert('Order Placed!')">Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=500" alt="">
+        <h2>Strawberry Cake</h2>
+        <p>₹599</p>
+        <button onclick="alert('Order Placed!')">Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=500" alt="">
+        <h2>Birthday Cake</h2>
+        <p>₹799</p>
+        <button onclick="alert('Order Placed!')">Buy Now</button>
+    </div>
+
+</div>
+
+<footer>
+    📞 Contact: 9876543210 <br>
+    📍 Jamshedpur, Jharkhand
+</footer>
+
+</body>
+</html>
